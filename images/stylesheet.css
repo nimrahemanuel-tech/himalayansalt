@@ -1,0 +1,87 @@
+.navbar-brand{
+    font-weight: 500;
+    /* color: #009970; */
+    color: white;
+    font-size: 24px;
+    transition: 0.3s color;
+}
+nav{
+    background-color: rgba(8, 8, 8);
+    position: inherit;
+}
+.login-button{
+    background-color: rgb(197, 80, 38);
+    color: #fff;
+    font-size: 14px;
+    padding: 8px 20px;
+    margin-right: 20px;
+    border-radius: 50px;
+    text-decoration: none;
+    transition: 0.3s background-color;
+}
+
+.login-button:hover{
+    background-color: rgb(197, 80, 38);
+}
+
+.navbar-toggler{
+    border: none;
+    font-size: 1.25rem;
+}
+.dropdown-menu{
+    background-color: white;
+}
+
+.navbar-toggter:focus, .btn-close:focus{
+    box-shadow: none;
+    outline: none;
+    border: none;
+    color: white;
+}
+
+.nav-link{
+     color: white;
+     font-weight: 500;
+     position: relative;
+}
+
+.nav-link:hover, .nav-link.active{
+      color: white;
+}
+#carouselExampleInterval{
+    background-color:rgb(197, 70, 112,0.8) ;
+}
+
+@media (min-width: 991px) {
+.nav-link::before{
+    content: "";
+    position: absolute;
+    bottom: 0%;
+    left: 50%;
+    transform: translateX(-50%);
+    width:100%;
+    height: 2px;
+    background-color: rgb(197, 80, 38);
+    visibility: hidden;
+    transition: 0.3s ease-in-out;
+}
+.navbar-brand{
+    margin-left: 10px;
+}
+.nav-link:hover::before, .nav-link.active::before{
+    width: 100%;
+    visibility: visible;
+}
+.nav-link{
+    color: white;
+
+}
+}
+.container h1{
+    padding-top: 50px;
+}
+.col a {
+    text-decoration: none;
+    list-style-type: none;
+    color: black;
+}
